@@ -43,6 +43,8 @@ It provides a browser-based editor that makes it easy to wire together flows usi
 - [FAQ](https://nodered.org/docs/faq/)
 - [Tutorials](https://nodered.org/docs/tutorials/)
 - [User Guide](https://nodered.org/docs/user-guide/)
+- [Offline machine event review](https://github.com/freezweb/maschinenmeldungen-lernen/tree/main/node-red-machine-events) - Node-RED example for checking synthetic events before an ERP handover.
+
 ## Nodes
 
 ### Analysis
